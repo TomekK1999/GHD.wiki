@@ -1,1 +1,1 @@
-sys
+This chapter is about to collect all requirements for the system and link them with relevant logical structure, physical structure and component.
