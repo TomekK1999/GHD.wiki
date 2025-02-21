@@ -1,5 +1,9 @@
 This chapter is about to collect all requirements for the system and link them with relevant logical structure, physical structure and component.
 
+## Performance requirements
+
+## Operational requirements
+
 ## Design requirements
 
 * System shall be constructed out of modules compatible with each other which allow full customization of each cabinet.
@@ -9,3 +13,5 @@ This chapter is about to collect all requirements for the system and link them w
 * System shall be designed according to ISO/IEC 15504.
 * System shall have a lifespan of 10 years.
 * The construction of the system shall be made out of stainless steel.
+
+## Usability requirements
